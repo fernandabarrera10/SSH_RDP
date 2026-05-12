@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSH y RDP</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    background:#111827;
+    padding:30px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.card{
+    background:#1e293b;
+    margin-bottom:40px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.5);
+}
+
+.card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.content{
+    padding:30px;
+}
+
+.content h2{
+    color:#38bdf8;
+    font-size:35px;
+}
+
+.content p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+.info{
+    background:#0f172a;
+    padding:20px;
+    border-left:5px solid #38bdf8;
+    margin-top:20px;
+    border-radius:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+.hidden{
+    display:none;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    margin-top:40px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🔐 SSH y 🖥️ RDP</h1>
+    <p>¿Qué son y para qué sirven?</p>
+</header>
+
+<div class="container">
+
+    <!-- SSH -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200" alt="SSH">
+
+        <div class="content">
+
+            <h2>🔐 ¿Qué es SSH?</h2>
+
+            <p>
+                SSH significa <b>Secure Shell</b>. 
+                Es un protocolo utilizado para conectarse de manera segura a otro computador o servidor a través de internet o una red local.
+            </p>
+
+            <p>
+                SSH es muy utilizado por administradores de sistemas, programadores y empresas para controlar servidores Linux de forma remota mediante comandos.
+            </p>
+
+            <div class="info">
+                <b>Funciones principales de SSH:</b>
+                <ul>
+                    <li>Acceso remoto seguro</li>
+                    <li>Administración de servidores Linux</li>
+                    <li>Transferencia segura de archivos</li>
+                    <li>Ejecución de comandos remotos</li>
+                </ul>
+            </div>
+
+            <button onclick="mostrarSSH()">
+                Ver ejemplo SSH
+            </button>
+
+            <div id="sshEjemplo" class="hidden info">
+<pre>
+ssh usuario@servidor.com
+
+Ejemplo:
+ssh admin@192.168.1.10
+</pre>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- RDP -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1496171367470-9ed9a91ea931?q=80&w=1200" alt="RDP">
+
+        <div class="content">
+
+            <h2>🖥️ ¿Qué es RDP?</h2>
+
+            <p>
+                RDP significa <b>Remote Desktop Protocol</b>. 
+                Es una tecnología creada por Microsoft que permite controlar otro computador de manera remota viendo su escritorio gráfico.
+            </p>
+
+            <p>
+                Con RDP puedes utilizar otro equipo como si estuvieras sentado frente a él, accediendo a programas, archivos y configuraciones.
+            </p>
+
+            <div class="info">
+                <b>Funciones principales de RDP:</b>
+                <ul>
+                    <li>Control remoto de computadores</li>
+                    <li>Soporte técnico remoto</li>
+                    <li>Acceso a oficinas virtuales</li>
+                    <li>Administración de servidores Windows</li>
+                </ul>
+            </div>
+
+            <button onclick="mostrarRDP()">
+                Ver ejemplo RDP
+            </button>
+
+            <div id="rdpEjemplo" class="hidden info">
+<pre>
+Equipo: 192.168.1.20
+Usuario: Administrador
+
+Conexión mediante:
+Escritorio Remoto de Windows
+</pre>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Página educativa sobre SSH y RDP
+</footer>
+
+<script>
+
+function mostrarSSH(){
+    document.getElementById("sshEjemplo")
+    .classList.toggle("hidden");
+}
+
+function mostrarRDP(){
+    document.getElementById("rdpEjemplo")
+    .classList.toggle("hidden");
+}
+
+</script>
+
+</body>
+</html>
